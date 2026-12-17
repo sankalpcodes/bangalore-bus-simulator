@@ -1,8 +1,8 @@
-# bangalore-bus-simulator
-Experience Bengaluru traffic from the driver's seat of a BMTC bus. Navigate HSR Layout, Koramangala and Indiranagar, dodge autos, pick up passengers and explore the city in this browser-based 3D driving simulator.
 # Namma Bus Simulator
 
 Drive a BMTC-inspired bus through Bengaluru in a browser. Start in HSR Layout, pick up passengers on the K-3 corridor, or head towards Indiranagar on your own schedule.
+
+![Bengaluru traffic from the driver’s seat](images/cab.png)
 
 ## First drive
 
@@ -25,6 +25,8 @@ CPWD Quarters → NIFT College → KEB 17th Cross → Jnana Srusti School → BD
 Continue from Koramangala through Ejipura and Domlur to Indiranagar. Look for the elevated metro near CMH Road. This stretch is a separate in-game drive.
 
 You can start directly in HSR Layout, Koramangala, Ejipura, Domlur, Indiranagar or CMH Road. Watch for Kannada and English signs, yellow-and-green autos and the different bus liveries.
+
+![Chase camera behind a blue bus in HSR Layout](images/chase.png)
 
 ## Controls
 
